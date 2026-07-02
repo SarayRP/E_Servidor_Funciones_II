@@ -1,0 +1,90 @@
+/* css basico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F0E4;
+}
+
+/* menu navegacion */
+nav {
+    background-color: #537D96;
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+}
+
+/* efecto hover */
+nav a:hover {
+    background-color: #44A194;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+/* contenedor */
+.contenedor {
+    width: 400px;
+    margin: 50px auto;
+    background: #FFF4EA;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* FORMULARIOS */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"] {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    padding: 10px;
+    background-color: #EC8F8D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background-color: #44A194;
+}
+
+/* RESULTADO */
+.resultado {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
